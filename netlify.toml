@@ -5,9 +5,11 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# Temporary "site under construction" page (OfertaStudio 2.0 style) while the new site is built.
+# Rollback: point `to` back to "/ofertastudio/index.html" (the previous homepage is kept unchanged in public/ofertastudio).
 [[redirects]]
   from = "/"
-  to = "/ofertastudio/index.html"
+  to = "/w-budowie/index.html"
   status = 200
   force = true
 

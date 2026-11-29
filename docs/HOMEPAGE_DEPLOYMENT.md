@@ -1,5 +1,13 @@
 # Strona główna — wdrożenie OfertaStudio.pl
 
+## Strona „w budowie” — 29 listopada 2026
+
+Na prośbę właściciela adres `/` pokazuje tymczasową informację o budowie nowej strony, w stylu OfertaStudio 2.0 (Archivo, JetBrains Mono, bursztynowy sygnał). Źródła: `public/w-budowie` (`index.html`, `styles.css`, lokalne fonty z licencjami SIL OFL, favicon, obraz Open Graph 1200 × 630). Strona nie zawiera formularza ani danych kontaktowych (decyzja właściciela), skryptów ani zasobów zewnętrznych; animacja nagłówka działa tylko bez `prefers-reduced-motion`.
+
+Zmieniono wyłącznie cel reguły dla `/`: w `netlify.toml` (reguła 200 na CDN) i w `next.config.ts` (odpowiednik lokalny). Pozostałe trasy Next.js działają bez zmian. Poprzednia strona główna (`public/ofertastudio`, w tym definicja formularza Netlify Forms `kontakt`) pozostaje w repozytorium bez zmian.
+
+Przywrócenie poprzedniej strony głównej: w obu plikach zmienić cel z `/w-budowie/index.html` z powrotem na `/ofertastudio/index.html` (albo cofnąć commit tej zmiany).
+
 ## Problem Explorer — wrzesień 2026
 
 Strona główna prowadzi od sytuacji klienta przez karuzelę 10 problemów i dopasowaną diagnozę do przykładu przed/po, zakresu, procesu, cen i kontaktu. Zachowuje zieloną identyfikację, lokalny font, oficjalne logotypy platform, ceny i Netlify Forms. Przywrócono checklistę oraz osobną sekcję studia. Szczegóły implementacji i testów: [HOMEPAGE_EXPLORER.md](HOMEPAGE_EXPLORER.md).
