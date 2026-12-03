@@ -5,11 +5,12 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Temporary "site under construction" page (OfertaStudio 2.0 style) while the new site is built.
-# Rollback: point `to` back to "/ofertastudio/index.html" (the previous homepage is kept unchanged in public/ofertastudio).
+# Temporary "coming soon" brand preview of OfertaStudio 2.0 (public/coming-soon, since 03.12.2026).
+# Rollback: point `to` back to "/w-budowie/index.html" (the previous "under construction" page, unchanged) or to
+# "/ofertastudio/index.html" (the homepage before 29.11.2026). Same rule in next.config.ts.
 [[redirects]]
   from = "/"
-  to = "/w-budowie/index.html"
+  to = "/coming-soon/index.html"
   status = 200
   force = true
 
