@@ -1,5 +1,13 @@
 # Strona główna — wdrożenie OfertaStudio.pl
 
+## Zapowiedź „coming soon” OfertaStudio 2.0 — 3 grudnia 2026
+
+Na prośbę właściciela adres `/` pokazuje tymczasową zapowiedź nowej odsłony marki (OfertaStudio 2.0): monumentalna typografia, Archivo i JetBrains Mono, bursztynowy kwadrat ze znaku, subtelna siatka konstrukcyjna. Źródła: `public/coming-soon` (`index.html`, `styles.css`, fonty w podzbiorach z licencjami SIL OFL, favicon SVG/PNG, obraz Open Graph 1200 × 630). Bez JavaScriptu, formularzy, danych kontaktowych (brak zweryfikowanego adresu e-mail), skryptów śledzących i zasobów zewnętrznych. Animacje wejścia tylko bez `prefers-reduced-motion`. Źródło projektu i raport QA: repozytorium `ofertastudio-v2` (`coming-soon/`, `docs/coming-soon-deployment-report.md`).
+
+Zmieniono wyłącznie cel reguły dla `/` w `netlify.toml` i `next.config.ts`. Pozostałe trasy działają bez zmian. Poprzednia strona „w budowie” (`public/w-budowie`) i strona sprzed 29.11.2026 (`public/ofertastudio`) zostają bez zmian.
+
+Przywrócenie: w obu plikach zmienić cel z `/coming-soon/index.html` na `/w-budowie/index.html` (albo cofnąć commit). Natychmiast, bez builda: w panelu Netlify (Deploys) opublikować poprzedni deploy produkcyjny `6b0bf8eb2a291b5a3498df5b`.
+
 ## Strona „w budowie” — 29 listopada 2026
 
 Na prośbę właściciela adres `/` pokazuje tymczasową informację o budowie nowej strony, w stylu OfertaStudio 2.0 (Archivo, JetBrains Mono, bursztynowy sygnał). Źródła: `public/w-budowie` (`index.html`, `styles.css`, lokalne fonty z licencjami SIL OFL, favicon, obraz Open Graph 1200 × 630). Strona nie zawiera formularza ani danych kontaktowych (decyzja właściciela), skryptów ani zasobów zewnętrznych; animacja nagłówka działa tylko bez `prefers-reduced-motion`.

@@ -12,8 +12,8 @@ const nextConfig: NextConfig = {
   rewrites() {
     return {
       beforeFiles: [
-        // Temporary "under construction" homepage; same rule as netlify.toml (rollback: "/ofertastudio/index.html").
-        { source: routes.home, destination: "/w-budowie/index.html" },
+        // Temporary "coming soon" homepage; same rule as netlify.toml (rollback: "/w-budowie/index.html").
+        { source: routes.home, destination: "/coming-soon/index.html" },
       ],
       afterFiles: [],
       fallback: [],

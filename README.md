@@ -6,7 +6,7 @@ Etapy 1–8 są ukończone: projekt posiada fundament techniczny, strategię mar
 
 ## Aktualna strona główna
 
-Od 29 listopada 2026 `https://ofertastudio.pl/` pokazuje tymczasową stronę „w budowie” z `public/w-budowie` (szczegóły i przywrócenie: [HOMEPAGE_DEPLOYMENT.md](docs/HOMEPAGE_DEPLOYMENT.md)). Poprzednia strona główna pozostaje w `public/ofertastudio`. Dokładna reguła 200 w `netlify.toml` obsługuje `/`; `next.config.ts` zapewnia odpowiednik dla uruchomienia lokalnego. Podstrony i laboratoria nadal korzystają z aplikacji Next.js. Szczegóły uruchomienia, wdrażania i ograniczenia formularza opisuje [HOMEPAGE_DEPLOYMENT.md](docs/HOMEPAGE_DEPLOYMENT.md).
+Od 3 grudnia 2026 `https://ofertastudio.pl/` pokazuje tymczasową zapowiedź OfertaStudio 2.0 („coming soon”) z `public/coming-soon`; poprzednia strona „w budowie” zostaje w `public/w-budowie` (szczegóły i przywrócenie: [HOMEPAGE_DEPLOYMENT.md](docs/HOMEPAGE_DEPLOYMENT.md)). Poprzednia strona główna pozostaje w `public/ofertastudio`. Dokładna reguła 200 w `netlify.toml` obsługuje `/`; `next.config.ts` zapewnia odpowiednik dla uruchomienia lokalnego. Podstrony i laboratoria nadal korzystają z aplikacji Next.js. Szczegóły uruchomienia, wdrażania i ograniczenia formularza opisuje [HOMEPAGE_DEPLOYMENT.md](docs/HOMEPAGE_DEPLOYMENT.md).
 
 ## Stack
 
